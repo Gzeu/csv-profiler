@@ -1,0 +1,12 @@
+{
+  "slug": "csv-profiler",
+  "title": "CSV Profiler",
+  "stack": "Node",
+  "description": "Profile delimited data for column-count mismatches, empty fields, duplicate rows and inferred column types.",
+  "features": "- Auto-detects comma, semicolon and tab delimiters\n- Flags row width mismatches and duplicate rows\n- Infers number/boolean/string column types\n- Produces copyable text and JSON profiles",
+  "usage": "Analyze a file or stdin (text or JSON):\n\n```bash\nnode cli.js sample.txt\nnode cli.js - --json < input.txt\nnode cli.js sample.txt --strict\n```\n\nExit code is `1` in `--strict` mode when a `high` severity finding is present, otherwise `0`.",
+  "cliHelp": "node cli.js <path|-> [--json] [--strict] [--max-lines N]",
+  "engineApi": "import { analyze, formatText, formatJson } from \"./src/core.js\";\n\nconst report = analyze(sampleText);\nconsole.log(formatText(report));\nconsole.log(formatJson(report));",
+  "inputPlaceholder": "Paste CSV or TSV rows here…",
+  "example": "id,name,active\n1,alpha,true\n2,beta,false\n3,gamma\n"
+}
