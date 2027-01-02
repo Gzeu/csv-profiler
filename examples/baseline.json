@@ -1,0 +1,60 @@
+{
+  "tool": "csv-profiler",
+  "version": "1.0.0",
+  "summary": "Profiled 3 rows × 3 columns (comma).",
+  "metrics": {
+    "rows": 3,
+    "columns": 3,
+    "badWidth": 1,
+    "duplicates": 0,
+    "columnsInferred": [
+      {
+        "column": "id",
+        "type": "number",
+        "empty": 0
+      },
+      {
+        "column": "name",
+        "type": "string",
+        "empty": 0
+      },
+      {
+        "column": "active",
+        "type": "boolean",
+        "empty": 0
+      }
+    ],
+    "bytes": 49,
+    "lines": 5,
+    "checksum": "10635fed",
+    "findings": 1,
+    "score": 75,
+    "grade": "B",
+    "high": 1,
+    "warn": 0,
+    "info": 0
+  },
+  "score": 75,
+  "grade": "B",
+  "counts": {
+    "high": 1,
+    "warn": 0,
+    "info": 0
+  },
+  "items": [
+    {
+      "id": "WIDTH_MISMATCH",
+      "level": "high",
+      "where": "row 4",
+      "message": "Expected 3 columns, got 2"
+    }
+  ],
+  "rules": [
+    {
+      "id": "WIDTH_MISMATCH",
+      "level": "high",
+      "message": "Expected 3 columns, got 2",
+      "fix": "Review row 4 and align it with the documented WIDTH_MISMATCH rule."
+    }
+  ]
+}
